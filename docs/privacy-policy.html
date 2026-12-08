@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Python Mastery</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-alt: #f0f4fa;
+      --text: #161d29;
+      --muted: #4b5565;
+      --primary: #1d4ed8;
+      --primary-soft: #e8efff;
+      --border: #dce3ee;
+      --accent: #0f766e;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d131d;
+        --surface: #141c28;
+        --surface-alt: #1a2434;
+        --text: #edf2f8;
+        --muted: #a6b3c6;
+        --primary: #60a5fa;
+        --primary-soft: #1e2d45;
+        --border: #263246;
+        --accent: #2dd4bf;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 24px;
+      margin-bottom: 22px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.3;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    nav.lang-jump {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    nav.lang-jump a {
+      text-decoration: none;
+      background: var(--surface-alt);
+      color: var(--primary);
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+
+    nav.lang-jump a:hover {
+      background: var(--primary-soft);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+    }
+
+    section.rtl {
+      direction: rtl;
+      text-align: right;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.4rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.08rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-inline-start: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+    }
+
+    code {
+      background: var(--surface-alt);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+    }
+
+    a {
+      color: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <span class="badge">Google Play Privacy Policy • سياسة الخصوصية</span>
+      <h1>Python Mastery — Privacy Policy</h1>
+      <p class="meta">
+        App Name: <strong>Python Mastery</strong> &bull;
+        Package ID: <code>com.hmidani.pythonist</code> &bull;
+        Last Updated: <strong>December 5, 2026</strong>
+      </p>
+      <nav class="lang-jump" aria-label="Language navigation">
+        <a href="#en">English Policy</a>
+        <a href="#ar" lang="ar" dir="rtl">السياسة باللغة العربية</a>
+      </nav>
+    </header>
+
+    <!-- ENGLISH SECTION -->
+    <section id="en" class="card" lang="en" dir="ltr">
+      <h2>Privacy Policy (English)</h2>
+      <p>
+        This Privacy Policy describes how <strong>Python Mastery</strong> (<code>com.hmidani.pythonist</code>)
+        handles information when you use our mobile learning application. We designed Python Mastery with
+        a local-first architecture that minimizes data collection and avoids unnecessary device permissions.
+      </p>
+
+      <h3>1. Information Stored Locally on Your Device</h3>
+      <p>
+        Most features of Python Mastery work completely offline. The following data is stored exclusively
+        on your device inside app-private storage (Room SQLite, DataStore Preferences, SharedPreferences,
+        and an isolated Python sandbox directory):
+      </p>
+      <ul>
+        <li><strong>Learner Profile &amp; Preferences:</strong> Optional display name, selected interface language, theme, and code editor settings.</li>
+        <li><strong>Learning Progress:</strong> Completed lessons, quiz scores, XP, streaks, spaced-repetition schedules, bookmarks, personal notes, and saved Python snippets.</li>
+        <li><strong>Sandbox Files:</strong> Practice files created or modified inside the app-private <code>python_learning_workspace</code> directory while running Python 3.11 via Chaquopy.</li>
+        <li><strong>AI Content Reports:</strong> When you report an AI-generated response in the app, the report category, optional comment, and message excerpt are logged locally on your device so reported responses can be hidden from conversation history.</li>
+      </ul>
+
+      <h3>2. Authentication, Cloud Sync &amp; Third-Party Services</h3>
+      <p>
+        Python Mastery uses <strong>Google Sign-In</strong> (via Jetpack Credential Manager and Firebase Authentication)
+        to associate your learning progress with your account and synchronize it across devices. Network access is used
+        for account authentication and the following services:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Feature / Service</th>
+            <th>Data Processed</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Google Sign-In &amp; Cloud Progress Sync</strong><br />(Firebase Authentication &amp; Cloud Firestore)</td>
+            <td>Firebase UID, Google display name, email address, optional profile photo URL, XP, streaks, completed lessons, quiz scores, and earned badges.</td>
+            <td>To authenticate your learner session and securely sync learning progress per user account (<code>/users/{userId}</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>Python AI Tutor</strong><br />(Firebase AI Logic / Gemini API)</td>
+            <td>The programming question, code snippet, or recent conversation turns you submit.</td>
+            <td>To generate educational Python explanations, debugging hints, and exercises over encrypted HTTPS/TLS.</td>
+          </tr>
+          <tr>
+            <td><strong>Firebase App Check</strong><br />(reCAPTCHA Enterprise)</td>
+            <td>App attestation / verification signals and standard network metadata (such as IP address).</td>
+            <td>To protect the AI backend against abuse, bots, and unauthorized API usage.</td>
+          </tr>
+          <tr>
+            <td><strong>External Knowledge Sources</strong></td>
+            <td>Public <code>http://</code> or <code>https://</code> website URLs that you explicitly enter.</td>
+            <td>To fetch and index public webpage text locally on your device for offline study search.</td>
+          </tr>
+          <tr>
+            <td><strong>Google AdMob &amp; User Messaging Platform (UMP)</strong></td>
+            <td>Android Advertising ID (<code>AD_ID</code>), coarse IP-based location, basic device/app diagnostics, ad interaction events, and regional consent status.</td>
+            <td>To display non-intrusive educational ads strictly outside active lessons/coding, honor GDPR/EEA/US privacy choices, and limit ad frequency.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        For more details on how Google / Firebase processes data for Firebase AI Logic, App Check, and Google AdMob, please review the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>,
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use our services</a>,
+        and
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy and Security Information</a>.
+      </p>
+
+      <h3>3. Device Permissions</h3>
+      <p>Python Mastery requests only standard network and advertising permissions:</p>
+      <ul>
+        <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> — used for the optional Python AI Tutor, user-added public educational URLs, and AdMob consent/ad delivery when online.</li>
+        <li><code>com.google.android.gms.permission.AD_ID</code> (merged via Google Mobile Ads SDK) — used by Google AdMob in accordance with your regional UMP consent preferences and Android privacy settings.</li>
+        <li>The app does <strong>not</strong> request access to external storage, photos/media, camera, microphone, contacts, or precise location.</li>
+      </ul>
+
+      <h3>4. Advertising, Consent &amp; Data Sharing</h3>
+      <ul>
+        <li>Python Mastery displays advertisements exclusively via the official <strong>Google Mobile Ads (AdMob) SDK</strong> outside active learning sessions (never while reading lessons, editing/running Python code, solving quizzes, or using the AI Tutor).</li>
+        <li>Where required by regional law (such as EEA, UK, Switzerland, or applicable US states), Google UMP requests your consent before loading ads, and you can update your choices anytime from <strong>Settings &rarr; Ad Privacy &amp; Consent</strong>.</li>
+        <li>You may also reset or opt out of personalized advertising in your Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>). We do <strong>not</strong> sell or rent personal data.</li>
+      </ul>
+
+      <h3>5. AI-Generated Content Moderation &amp; Safety</h3>
+      <p>
+        Python AI Tutor enforces safety filters and includes an in-app <strong>Report</strong> button on every
+        AI-generated response so learners can flag inaccurate, offensive, or unsafe content and immediately
+        hide it from their session. Please avoid entering sensitive personal, financial, or confidential data into AI prompts.
+      </p>
+
+      <h3>6. Data Retention &amp; Deletion</h3>
+      <p>
+        Local progress, notes, sandbox files, saved links, and AI report records reside on your device and can be
+        deleted at any time by clearing the conversation, deleting sources, clearing app data in Android System Settings,
+        or uninstalling the app. Synced account progress in Cloud Firestore is protected by per-user Firebase security rules
+        and you may sign out anytime via <strong>Settings &rarr; Sign Out</strong> or contact us to request cloud account data deletion.
+      </p>
+
+      <h3>7. Children's Privacy</h3>
+      <p>
+        Python Mastery is an educational Python learning tool and does not knowingly collect personal information
+        from children under the age of 13 (or the applicable minimum age in your jurisdiction). If you believe a child
+        has shared personal information through an online prompt or correspondence, please contact us so we can assist.
+      </p>
+
+      <h3>8. Changes to This Policy</h3>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app improvements or legal requirements.
+        Any updates will be published on this page with an updated effective date.
+      </p>
+
+      <h3>9. Contact Us</h3>
+      <p>
+        If you have any questions or privacy requests regarding Python Mastery, please contact the developer at:
+        <a href="mailto:hmidaniabdelilah92@gmail.com">hmidaniabdelilah92@gmail.com</a>
+      </p>
+    </section>
+
+    <!-- ARABIC SECTION -->
+    <section id="ar" class="card rtl" lang="ar" dir="rtl">
+      <h2>سياسة الخصوصية (العربية)</h2>
+      <p>
+        توضح سياسة الخصوصية هذه كيفية تعامل تطبيق <strong>Python Mastery</strong>
+        (<code>com.hmidani.pythonist</code>) مع البيانات عند استخدامك للتطبيق التعليمي لتعلّم لغة بايثون.
+        تم تصميم التطبيق بنهج يعتمد على التخزين المحلي أولاً مع تقليل جمع البيانات وتجنب الأذونات غير الضرورية.
+      </p>
+
+      <h3>1. البيانات المحفوظة محلياً على جهازك</h3>
+      <p>
+        تعمل معظم ميزات التطبيق بالكامل دون اتصال بالإنترنت، وتُحفظ البيانات التالية محلياً فقط داخل مساحة
+        التطبيق الخاصة (Room SQLite وDataStore وSharedPreferences ومجلد التدريب المعزول):
+      </p>
+      <ul>
+        <li><strong>ملف المتعلم والتفضيلات:</strong> الاسم الاختياري، لغة الواجهة المختارة، المظهر، وإعدادات محرر الشيفرة.</li>
+        <li><strong>تقدّم التعلّم:</strong> الدروس المكتملة، نتائج الاختبارات، نقاط الخبرة (XP)، المراجعة المتباعدة، المفضلة، الملاحظات، والشيفرات المحفوظة.</li>
+        <li><strong>ملفات مساحة التدريب:</strong> الملفات التدريبية المنشأة أو المعدّلة داخل المجلد المعزول <code>python_learning_workspace</code> أثناء تشغيل Python 3.11 عبر Chaquopy.</li>
+        <li><strong>بلاغات محتوى الذكاء الاصطناعي:</strong> عند الإبلاغ عن ردّ مولّد بالذكاء الاصطناعي داخل التطبيق، يُحفظ سبب البلاغ والتفاصيل الاختيارية محلياً لإخفاء الرد ومنع إرساله ضمن سياق المحادثة.</li>
+      </ul>
+
+      <h3>2. تسجيل الدخول والمزامنة السحابية والخدمات الخارجية</h3>
+      <p>
+        يستخدم التطبيق <strong>تسجيل الدخول عبر Google</strong> (عبر Credential Manager وFirebase Authentication)
+        لربط تقدّمك التعليمي بحسابك ومزامنته بين أجهزتك. يُستخدم الاتصال بالإنترنت للمصادقة وللميزات التالية:
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>الميزة / الخدمة</th>
+            <th>البيانات المعالجة</th>
+            <th>الغرض</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>تسجيل الدخول عبر Google والمزامنة السحابية</strong><br />(Firebase Authentication وCloud Firestore)</td>
+            <td>معرّف Firebase UID، الاسم، البريد الإلكتروني، رابط الصورة الاختياري، نقاط الخبرة XP، الدروس المكتملة، نتائج الاختبارات، والأوسمة.</td>
+            <td>تأمين جلسة المتعلم ومزامنة التقدّم التعليمي الخاص بالمستخدم حصراً ضمن مسار حسابه (<code>/users/{userId}</code>).</td>
+          </tr>
+          <tr>
+            <td><strong>المدرس الذكي (Python AI Tutor)</strong><br />عبر Firebase AI Logic / Gemini API</td>
+            <td>السؤال البرمجي أو الشيفرة أو سياق المحادثة الحالي الذي ترسله.</td>
+            <td>توليد شروحات بايثون وتلميحات تصحيح الأخطاء عبر اتصال مشفر HTTPS/TLS.</td>
+          </tr>
+          <tr>
+            <td><strong>Firebase App Check</strong><br />(reCAPTCHA Enterprise)</td>
+            <td>إشارات التحقق من سلامة التطبيق وبيانات الشبكة القياسية (مثل عنوان IP).</td>
+            <td>حماية خدمة الذكاء الاصطناعي من إساءة الاستخدام والطلبات الآلية غير المصرح بها.</td>
+          </tr>
+          <tr>
+            <td><strong>المصادر الإلكترونية الخارجية</strong></td>
+            <td>روابط صفحات الويب العامة (<code>http://</code> أو <code>https://</code>) التي تضيفها بنفسك.</td>
+            <td>جلب نص الصفحة وفهرسته محلياً على جهازك للبحث السريع دون اتصال.</td>
+          </tr>
+          <tr>
+            <td><strong>Google AdMob ومنصة موافقة المستخدم (UMP)</strong></td>
+            <td>معرّف الإعلانات في Android (<code>AD_ID</code>)، الموقع التقريبي المعتمد على IP، معلومات الجهاز الأساسية، وتفاعلات الإعلانات وحالة الموافقة.</td>
+            <td>عرض إعلانات غير مزعجة خارج جلسات التعلّم والبرمجة، واحترام خيارات الخصوصية الإقليمية (GDPR)، وضبط تردد العرض.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        للمزيد من التفاصيل حول معالجة Google وFirebase وAdMob للبيانات، يرجى الاطلاع على
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">سياسة خصوصية Google</a>
+        و
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">كيف تستخدم Google البيانات من التطبيقات الشريكة</a>
+        و
+        <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">معلومات الخصوصية والأمان في Firebase</a>.
+      </p>
+
+      <h3>3. أذونات الجهاز</h3>
+      <ul>
+        <li>يستخدم التطبيق أذونات الشبكة القياسية (<code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code>) لدعم المدرس الذكي والروابط الخارجية وطلبات الموافقة والإعلانات عند توفر الإنترنت.</li>
+        <li>يتضمن التطبيق إذن <code>AD_ID</code> عبر حزمة Google Mobile Ads SDK ويُستخدم وفق تفضيلات الموافقة الإقليمية وإعدادات نظام Android.</li>
+        <li>لا يطلب التطبيق <strong>أي أذونات</strong> للوصول إلى ملفات الهاتف أو الصور أو الكاميرا أو الميكروفون أو جهات الاتصال أو الموقع الدقيق.</li>
+      </ul>
+
+      <h3>4. الإعلانات والموافقة ومشاركة البيانات</h3>
+      <ul>
+        <li>يعرض التطبيق الإعلانات عبر حزمة <strong>Google Mobile Ads (AdMob)</strong> الرسمية فقط خارج جلسات التعلّم النشطة (لا تظهر إعلانات مطلقاً أثناء الدروس أو محرر Python أو الاختبارات أو المدرس الذكي).</li>
+        <li>في المناطق الخاضعة لأنظمة الخصوصية (مثل المنطقة الاقتصادية الأوروبية وبريطانيا)، تطلب منصة Google UMP موافقتك أولاً، ويمكنك تعديل خياراتك لاحقاً عبر <strong>الإعدادات &larr; خصوصية الإعلانات والموافقة</strong>.</li>
+        <li>يمكنك أيضاً إعادة تعيين معرّف الإعلانات أو تعطيل التخصيص من إعدادات جهاز Android. نحن لا نبيع بيانات المستخدمين أو نؤجرها مطلقاً.</li>
+      </ul>
+
+      <h3>5. أمان المحتوى المولّد بالذكاء الاصطناعي والإبلاغ عنه</h3>
+      <p>
+        يتضمن المدرس الذكي مرشحات أمان وزر <strong>«إبلاغ»</strong> مباشرة داخل الواجهة على كل رد مولّد بالذكاء الاصطناعي
+        لتمكين المستخدمين من الإبلاغ عن أي محتوى غير دقيق أو غير مناسب وإخفائه فوراً. يُرجى عدم إدخال بيانات شخصية
+        حساسة أو سرية في المحادثات.
+      </p>
+
+      <h3>6. الاحتفاظ بالبيانات وحذفها</h3>
+      <p>
+        تُحفظ البيانات المحلية والملاحظات وملفات التدريب والبلاغات على جهازك ويمكنك حذفها في أي وقت عبر مسح المحادثة
+        أو مسح بيانات التطبيق أو إزالته. كما تُحمى بيانات التقدّم السحابية بقواعد أمان صارمة لحسابك فقط، ويمكنك تسجيل
+        الخروج في أي وقت من <strong>الإعدادات &larr; تسجيل الخروج</strong> أو مراسلتنا لطلب حذف بيانات الحساب السحابية.
+      </p>
+
+      <h3>7. خصوصية الأطفال</h3>
+      <p>
+        التطبيق مخصص لتعلّم البرمجة ولا يجمع عن قصد بيانات شخصية من الأطفال دون سن 13 عاماً (أو السن القانوني المعمول به
+        في بلدك). في حال وجود أي استفسار، يُرجى التواصل معنا عبر البريد الإلكتروني أدناه.
+      </p>
+
+      <h3>8. التعديلات على هذه السياسة</h3>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية هذه عند الحاجة لمواكبة تحديثات التطبيق أو المتطلبات التنظيمية، وسيتم نشر أي تحديث
+        في هذه الصفحة مع تاريخ التحديث الجديد.
+      </p>
+
+      <h3>9. التواصل معنا</h3>
+      <p>
+        لأي استفسار أو طلب متعلق بالخصوصية، يمكنكم التواصل مع مطور التطبيق عبر البريد الإلكتروني:
+        <a href="mailto:hmidaniabdelilah92@gmail.com">hmidaniabdelilah92@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Python Mastery (<code>com.hmidani.pythonist</code>). All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
