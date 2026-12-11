@@ -194,7 +194,7 @@
       <p class="meta">
         App Name: <strong>Python Mastery</strong> &bull;
         Package ID: <code>com.hmidani.pythonist</code> &bull;
-        Last Updated: <strong>December 5, 2026</strong>
+        Last Updated: <strong>December 11, 2026</strong>
       </p>
       <nav class="lang-jump" aria-label="Language navigation">
         <a href="#en">English Policy</a>
@@ -250,7 +250,7 @@
             <td>To generate educational Python explanations, debugging hints, and exercises over encrypted HTTPS/TLS.</td>
           </tr>
           <tr>
-            <td><strong>Firebase App Check</strong><br />(reCAPTCHA Enterprise)</td>
+            <td><strong>Firebase App Check</strong><br />(Play Integrity &amp; reCAPTCHA Enterprise)</td>
             <td>App attestation / verification signals and standard network metadata (such as IP address).</td>
             <td>To protect the AI backend against abuse, bots, and unauthorized API usage.</td>
           </tr>
@@ -298,10 +298,22 @@
 
       <h3>6. Data Retention &amp; Deletion</h3>
       <p>
-        Local progress, notes, sandbox files, saved links, and AI report records reside on your device and can be
-        deleted at any time by clearing the conversation, deleting sources, clearing app data in Android System Settings,
-        or uninstalling the app. Synced account progress in Cloud Firestore is protected by per-user Firebase security rules
-        and you may sign out anytime via <strong>Settings &rarr; Sign Out</strong> or contact us to request cloud account data deletion.
+        <strong>Local Device Data:</strong> Local progress, notes, sandbox files, saved links, and AI report records
+        reside on your device and can be deleted at any time by clearing the conversation, deleting sources, clearing
+        app data in Android System Settings, or uninstalling the app.
+      </p>
+      <p>
+        <strong>In-App Firebase Cloud Data Deletion:</strong> Synced account progress in Cloud Firestore is protected
+        by per-user Firebase security rules (<code>/users/{userId}</code>). You can permanently delete all of your data
+        stored on Firebase anytime directly inside the app via
+        <strong>Settings &rarr; Google Account &amp; Sync &rarr; Delete All Firebase Data</strong>, which immediately
+        erases your cloud profile, XP, streaks, lesson progress, learning logs, and earned badges and signs you out.
+      </p>
+      <p>
+        <strong>Automatic 90-Day Cloud Deletion:</strong> All user records stored in Cloud Firestore include an
+        automatic <strong>90-day</strong> retention expiration timestamp (<code>expiresAt</code>). Inactive cloud data
+        and older activity logs are automatically purged after 90 days. You may also sign out anytime via
+        <strong>Settings &rarr; Sign Out</strong> or contact us for any additional privacy requests.
       </p>
 
       <h3>7. Children's Privacy</h3>
@@ -370,7 +382,7 @@
             <td>توليد شروحات بايثون وتلميحات تصحيح الأخطاء عبر اتصال مشفر HTTPS/TLS.</td>
           </tr>
           <tr>
-            <td><strong>Firebase App Check</strong><br />(reCAPTCHA Enterprise)</td>
+            <td><strong>Firebase App Check</strong><br />(Play Integrity وreCAPTCHA Enterprise)</td>
             <td>إشارات التحقق من سلامة التطبيق وبيانات الشبكة القياسية (مثل عنوان IP).</td>
             <td>حماية خدمة الذكاء الاصطناعي من إساءة الاستخدام والطلبات الآلية غير المصرح بها.</td>
           </tr>
@@ -418,9 +430,21 @@
 
       <h3>6. الاحتفاظ بالبيانات وحذفها</h3>
       <p>
-        تُحفظ البيانات المحلية والملاحظات وملفات التدريب والبلاغات على جهازك ويمكنك حذفها في أي وقت عبر مسح المحادثة
-        أو مسح بيانات التطبيق أو إزالته. كما تُحمى بيانات التقدّم السحابية بقواعد أمان صارمة لحسابك فقط، ويمكنك تسجيل
-        الخروج في أي وقت من <strong>الإعدادات &larr; تسجيل الخروج</strong> أو مراسلتنا لطلب حذف بيانات الحساب السحابية.
+        <strong>البيانات المحلية على الجهاز:</strong> تُحفظ البيانات المحلية والملاحظات وملفات التدريب والبلاغات على
+        جهازك، ويمكنك حذفها في أي وقت عبر مسح المحادثة أو مسح بيانات التطبيق أو إزالته من الجهاز.
+      </p>
+      <p>
+        <strong>حذف بيانات Firebase مباشرة من داخل التطبيق:</strong> تُحمى بيانات التقدّم السحابية في Cloud Firestore
+        بقواعد أمان صارمة لحسابك فقط (<code>/users/{userId}</code>). يمكنك حذف جميع بياناتك المخزّنة على Firebase نهائياً
+        في أي وقت من داخل التطبيق عبر
+        <strong>الإعدادات &larr; حساب Google والمزامنة السحابية &larr; حذف جميع بيانات Firebase</strong>، حيث يتم مسح
+        ملف الحساب ونقاط XP وسلسلة الأيام وتقدّم الدروس وسجل التعلّم والأوسمة فوراً مع تسجيل خروجك.
+      </p>
+      <p>
+        <strong>الحذف التلقائي بعد مرور 90 يوماً:</strong> تحتوي جميع السجلات المخزّنة في Cloud Firestore على تاريخ انتهاء
+        صلاحية تلقائي مدته <strong>90 يوماً</strong> (<code>expiresAt</code>)، وتُحذف البيانات السحابية غير النشطة
+        وسجلات النشاط القديمة تلقائياً بعد مرور 90 يوماً. كما يمكنك تسجيل الخروج في أي وقت من
+        <strong>الإعدادات &larr; تسجيل الخروج</strong> أو مراسلتنا لأي طلبات متعلقة بالخصوصية.
       </p>
 
       <h3>7. خصوصية الأطفال</h3>
